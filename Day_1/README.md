@@ -27,3 +27,12 @@ To get things set up, I'm going to do
 and then you make the index.js, and then to run it:
 `node index.js`
 
+seanbailey@MacBook-Pro-4 Day_1 % node ./part2.js ./test_data.txt   
+Processing file ./test_data.txt
+Data read complete!
+6
+seanbailey@MacBook-Pro-4 Day_1 % node ./part2.js ./puzzle_input.txt
+Processing file ./puzzle_input.txt
+Data read complete!
+6379
+seanbailey@MacBook-Pro-4 Day_1 % 
